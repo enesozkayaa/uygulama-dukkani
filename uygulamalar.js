@@ -16,6 +16,11 @@
 
 const UYGULAMALAR = [
   {
+    repo: 'seferi-miyim', ad: 'Seferi miyim?', tur: 'ibadet', renk: '#0d2540', emoji: '🛣️',
+    aciklama: 'Yolculukta seferî misin? Hanefî mezhebine göre: nereden nereye gideceğini seç, şehrinin son evinden varacağın yerin ilk evine yol 90 km’yi geçiyor mu, haritada gör. Yol seçenekleri, yolu çekip değiştirme, 15 gün kuralı ve dönüş yolu.',
+    etiketler: ['🗺️ Harita', '🛣️ Yol seçenekleri', '🕌 Hanefî'],
+  },
+  {
     repo: 'kiblegah', ad: 'Kıblegah', tur: 'ibadet', renk: '#0f3d2e', emoji: '🕋',
     aciklama: 'Kıbleyi uydu haritasında bul. Kâbe’den evinin çatısına en kısa yolu Google Earth’teki gibi çizer; yönü çatına, sokağına bakarak okursun. Pusula kullanmaz, şaşmaz.',
     etiketler: ['🛰️ Uydu haritası', '🧭 Pusulasız', '🔒 Konum telefonda kalır'],
