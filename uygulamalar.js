@@ -16,6 +16,11 @@
 
 const UYGULAMALAR = [
   {
+    repo: 'zekat-defteri', ad: 'Zekât Defteri', tur: 'ibadet', renk: '#4a1020', emoji: '💰',
+    aciklama: 'Hanefî mezhebine göre zekâtını hesapla: nakit, döviz, altın, gümüş, ticaret malı, alacak ve borçlarını yaz; güncel fiyatlarla kırkta birini bulur. Nisaba ulaştığın günden bir hicrî yıl sayar, zekât gününe kaç gün kaldığını gösterir.',
+    etiketler: ['📅 Hicrî yıl sayacı', '💱 Güncel altın / döviz', '🔒 Bilgiler telefonda kalır'],
+  },
+  {
     repo: 'seferi-miyim', ad: 'Seferi miyim?', tur: 'ibadet', renk: '#0d2540', emoji: '🛣️',
     aciklama: 'Yolculukta seferî misin? Hanefî mezhebine göre: nereden nereye gideceğini seç, şehrinin son evinden varacağın yerin ilk evine yol 90 km’yi geçiyor mu, haritada gör. Yol seçenekleri, yolu çekip değiştirme, 15 gün kuralı ve dönüş yolu.',
     etiketler: ['🗺️ Harita', '🛣️ Yol seçenekleri', '🕌 Hanefî'],
