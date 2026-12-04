@@ -16,6 +16,11 @@
 
 const UYGULAMALAR = [
   {
+    repo: 'namaz-vakti', ad: 'Namaz Vakti', tur: 'ibadet', renk: '#0b1430', emoji: '🕌',
+    aciklama: 'Konumunu bulup Diyanet’in ilçe vakitlerini getirir; bir sonraki namaza kalan süreyi sayar. İmsakiye, kerahat vakitleri, kandiller, haftalık kıldım tablosu ve kaza borcu, kıble pusulası ve zikirmatik.',
+    etiketler: ['⏳ Kalan süre', '✅ Kıldım + kaza', '📴 İnternetsiz çalışır'],
+  },
+  {
     repo: 'zekat-defteri', ad: 'Zekât Defteri', tur: 'ibadet', renk: '#4a1020', emoji: '💰',
     aciklama: 'Hanefî mezhebine göre zekâtını hesapla: nakit, döviz, altın, gümüş, ticaret malı, alacak ve borçlarını yaz; güncel fiyatlarla kırkta birini bulur. Nisaba ulaştığın günden bir hicrî yıl sayar, zekât gününe kaç gün kaldığını gösterir.',
     etiketler: ['📅 Hicrî yıl sayacı', '💱 Güncel altın / döviz', '🔒 Bilgiler telefonda kalır'],
