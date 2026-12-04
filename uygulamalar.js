@@ -16,6 +16,11 @@
 
 const UYGULAMALAR = [
   {
+    repo: 'miras-defteri', ad: 'Miras Defteri', tur: 'ibadet', renk: '#136f73', emoji: '⚖️',
+    aciklama: 'Hanefî mezhebine göre ferâiz (miras) hesabı: geride kalan yakınları seç, malı yaz; herkesin payını kesir, yüzde ve TL olarak gösterir. Her payın nedeni ve delili, pasta grafiği, örnekli ferâiz dersleri.',
+    etiketler: ['📖 Neden bu pay?', '🥧 Pasta grafiği', '🔒 Bilgiler telefonda kalır'],
+  },
+  {
     repo: 'namaz-vakti', ad: 'Namaz Vakti', tur: 'ibadet', renk: '#0b1430', emoji: '🕌',
     aciklama: 'Konumunu bulup Diyanet’in ilçe vakitlerini getirir; bir sonraki namaza kalan süreyi sayar. İmsakiye, kerahat vakitleri, kandiller, haftalık kıldım tablosu ve kaza borcu, kıble pusulası ve zikirmatik.',
     etiketler: ['⏳ Kalan süre', '✅ Kıldım + kaza', '📴 İnternetsiz çalışır'],
