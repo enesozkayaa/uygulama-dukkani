@@ -17,6 +17,11 @@
 
 const UYGULAMALAR = [
   {
+    repo: 'turk-cakisi', ad: 'Türk Çakısı', tur: 'arac', renk: '#e30a17', emoji: '🇹🇷',
+    aciklama: 'Dosyan için her şey tek yerde: PDF birleştir, böl, sıkıştır, imzala, sayfa numarası ve filigran ekle; resmi küçült, kırp, dönüştür (HEIC→JPG), konum bilgisini ve istemediğin yerleri sil. Dosyan cihazından çıkmaz.',
+    etiketler: ['📄 PDF araçları', '🖼️ Resim araçları', '🔒 Dosyan cihazında kalır'],
+  },
+  {
     repo: 'tavaf-sayaci', ad: 'Tavaf Sayacı', tur: 'ibadet', renk: '#8a6a3b', emoji: '🕋', apk: 'tavaf-sayaci.apk',
     aciklama: 'Umrede ve hacda tavaf ile sa’y şavtlarını GPS ile sayar: Hacerülesved hizasını ya da Safâ–Merve’yi her geçişinde titreşim, sesli sayı veya zil ile haber verir, 7’de bildirir. Yürüdüğün yolu haritaya çizip kaydeder. Android uygulamasıdır (APK).',
     etiketler: ['📱 Android APK', '📳 Titreşim + sesli sayı', '🗺️ Yol kaydı'],
