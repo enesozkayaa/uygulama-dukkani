@@ -8,6 +8,7 @@
 //   tur      : Filtre için tür ('ibadet', 'arac', 'saglik', 'eglence')
 //   renk     : İkon yüklenemezse kapakta kullanılacak renk
 //   emoji    : İkon yüklenemezse kapakta görünecek emoji
+//   apk      : (isteğe bağlı) Android uygulamasıysa APK dosya adı; 'Aç' yerine 'APK indir' düğmesi çıkar
 //   ikonSurum: (isteğe bağlı) uygulamanın simgesi değişince 1 artır, dükkan yenisini göstersin
 // İkon otomatik olarak <repo>/ikonlar/ikon-512.png adresinden alınır.
 // Sonra sw.js'teki ONBELLEK numarasını 1 artır, commit + push yap.
@@ -15,6 +16,11 @@
 // =============================================================
 
 const UYGULAMALAR = [
+  {
+    repo: 'tavaf-sayaci', ad: 'Tavaf Sayacı', tur: 'ibadet', renk: '#8a6a3b', emoji: '🕋', apk: 'tavaf-sayaci.apk',
+    aciklama: 'Umrede ve hacda tavaf ile sa’y şavtlarını GPS ile sayar: Hacerülesved hizasını ya da Safâ–Merve’yi her geçişinde titreşim, sesli sayı veya zil ile haber verir, 7’de bildirir. Yürüdüğün yolu haritaya çizip kaydeder. Android uygulamasıdır (APK).',
+    etiketler: ['📱 Android APK', '📳 Titreşim + sesli sayı', '🗺️ Yol kaydı'],
+  },
   {
     repo: 'miras-defteri', ad: 'Miras Defteri', tur: 'ibadet', renk: '#136f73', emoji: '⚖️',
     aciklama: 'Hanefî mezhebine göre ferâiz (miras) hesabı: geride kalan yakınları seç, malı yaz; herkesin payını kesir, yüzde ve TL olarak gösterir. Her payın nedeni ve delili, pasta grafiği, örnekli ferâiz dersleri.',

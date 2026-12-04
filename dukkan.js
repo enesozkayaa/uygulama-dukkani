@@ -51,9 +51,10 @@
     o.etiketler.forEach(e => rozetler.append(el('span', 'rozet', e)));
     govde.append(rozetler);
 
-    const oyna = el('a', 'oyna', '▶ Aç');
-    oyna.href = adres;
-    yeniSekme(oyna);
+    // Android uygulamaları: APK doğrudan iner; kapak kurulum anlatımlı sayfayı açar
+    const oyna = el('a', 'oyna', o.apk ? '⬇️ APK indir' : '▶ Aç');
+    oyna.href = o.apk ? adres + o.apk : adres;
+    if (o.apk) oyna.setAttribute('download', o.apk); else yeniSekme(oyna);
     govde.append(oyna);
 
     kart.append(kapak, govde);
