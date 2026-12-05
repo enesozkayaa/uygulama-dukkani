@@ -9,6 +9,7 @@
 //   renk     : İkon yüklenemezse kapakta kullanılacak renk
 //   emoji    : İkon yüklenemezse kapakta görünecek emoji
 //   apk      : (isteğe bağlı) Android uygulamasıysa APK dosya adı; 'Aç' yerine 'APK indir' düğmesi çıkar
+//   iphone   : (isteğe bağlı) APK'lı uygulamanın iPhone kurulum sayfası (ör. 'iphone.html'); iPhone'da bu düğme çıkar
 //   ikonSurum: (isteğe bağlı) uygulamanın simgesi değişince 1 artır, dükkan yenisini göstersin
 // İkon otomatik olarak <repo>/ikonlar/ikon-512.png adresinden alınır.
 // Sonra sw.js'teki ONBELLEK numarasını 1 artır, commit + push yap.
@@ -27,7 +28,7 @@ const UYGULAMALAR = [
     etiketler: ['📱 Android APK', '📳 Titreşim + sesli sayı', '🗺️ Yol kaydı'],
   },
   {
-    repo: 'kuran-widget', ad: "Kur'an Widget", tur: 'ibadet', renk: '#0f3d2e', emoji: '📖', apk: 'kuran-widget.apk',
+    repo: 'kuran-widget', ad: "Kur'an Widget", tur: 'ibadet', renk: '#0f3d2e', emoji: '📖', apk: 'kuran-widget.apk', iphone: 'iphone.html',
     aciklama: "Telefonunun ana ekranına ayet ve hadis koyar. Ne sıklıkla değişeceğini sen seçersin (15 dakikadan her güne, ya da ekranı her açışında); istersen kilit ekranında da görünür. Ali Özek ve ark. meali, Arapçasıyla. Ücretsiz, reklamsız. Android'de APK, iPhone'da ücretsiz Scriptable uygulamasıyla.",
     etiketler: ['📱 Android + iPhone', '🔄 Değişme sıklığı sende', '📴 İnternetsiz çalışır'],
   },

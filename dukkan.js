@@ -5,6 +5,8 @@
 
 (function () {
   const KOK = 'https://enesozkayaa.github.io/';
+  // iPhone / iPad (yeni iPad'ler kendini Mac gibi tanıtır, dokunmatikten anlaşılır)
+  const IOS = /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
   const vitrin = document.getElementById('vitrin');
   const filtreler = document.getElementById('filtreler');
 
@@ -51,10 +53,18 @@
     o.etiketler.forEach(e => rozetler.append(el('span', 'rozet', e)));
     govde.append(rozetler);
 
-    // Android uygulamaları: APK doğrudan iner; kapak kurulum anlatımlı sayfayı açar
-    const oyna = el('a', 'oyna', o.apk ? '⬇️ APK indir' : '▶ Aç');
-    oyna.href = o.apk ? adres + o.apk : adres;
-    if (o.apk) oyna.setAttribute('download', o.apk); else yeniSekme(oyna);
+    // Android uygulamaları: APK doğrudan iner; kapak kurulum anlatımlı sayfayı açar.
+    // iPhone'da APK çalışmaz: iPhone kurulum sayfası varsa ona, yoksa uygulamanın sayfasına gider.
+    let oyna;
+    if (o.apk && IOS) {
+      oyna = el('a', 'oyna', o.iphone ? '📱 iPhone\'da kur' : 'ℹ️ Sadece Android');
+      oyna.href = adres + (o.iphone || '');
+      yeniSekme(oyna);
+    } else {
+      oyna = el('a', 'oyna', o.apk ? '⬇️ APK indir' : '▶ Aç');
+      oyna.href = o.apk ? adres + o.apk : adres;
+      if (o.apk) oyna.setAttribute('download', o.apk); else yeniSekme(oyna);
+    }
     govde.append(oyna);
 
     kart.append(kapak, govde);
