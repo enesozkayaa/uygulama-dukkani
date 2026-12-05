@@ -27,6 +27,11 @@ const UYGULAMALAR = [
     etiketler: ['📱 Android APK', '📳 Titreşim + sesli sayı', '🗺️ Yol kaydı'],
   },
   {
+    repo: 'kuran-widget', ad: "Kur'an Widget", tur: 'ibadet', renk: '#0f3d2e', emoji: '📖', apk: 'kuran-widget.apk',
+    aciklama: "Telefonunun ana ekranına ayet ve hadis koyar. Ne sıklıkla değişeceğini sen seçersin (15 dakikadan her güne, ya da ekranı her açışında); istersen kilit ekranında da görünür. Ali Özek ve ark. meali, Arapçasıyla. Ücretsiz, reklamsız. Android uygulamasıdır (APK).",
+    etiketler: ['📱 Android APK', '🔄 Değişme sıklığı sende', '📴 İnternetsiz çalışır'],
+  },
+  {
     repo: 'miras-defteri', ad: 'Miras Defteri', tur: 'ibadet', renk: '#136f73', emoji: '⚖️',
     aciklama: 'Hanefî mezhebine göre ferâiz (miras) hesabı: geride kalan yakınları seç, malı yaz; herkesin payını kesir, yüzde ve TL olarak gösterir. Her payın nedeni ve delili, pasta grafiği, örnekli ferâiz dersleri.',
     etiketler: ['📖 Neden bu pay?', '🥧 Pasta grafiği', '🔒 Bilgiler telefonda kalır'],
