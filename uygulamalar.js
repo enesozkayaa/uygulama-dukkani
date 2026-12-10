@@ -2,6 +2,7 @@
 // Uygulama Dükkanı - UYGULAMA LİSTESİ
 // Yeni uygulama eklemek için SADECE bu listeye bir blok ekle.
 //   repo     : GitHub'daki depo adı (adres: enesozkayaa.github.io/<repo>/)
+//   tarih    : Yayına çıktığı gün 'YYYY-AA-GG' (sıralama için)
 //   ad       : Kartta görünen isim
 //   aciklama : Kısa Türkçe açıklama
 //   etiketler: Küçük rozetler (ör. '🛰️ Uydu haritası', '📴 İnternetsiz çalışır')
@@ -18,42 +19,42 @@
 
 const UYGULAMALAR = [
   {
-    repo: 'turk-cakisi', ad: 'Türk Çakısı', tur: 'arac', renk: '#e30a17', emoji: '🇹🇷',
+    repo: 'turk-cakisi', tarih: '2026-12-04', ad: 'Türk Çakısı', tur: 'arac', renk: '#e30a17', emoji: '🇹🇷',
     aciklama: 'Dosyan için her şey tek yerde: PDF birleştir, böl, sıkıştır, imzala, sayfa numarası ve filigran ekle; resmi küçült, kırp, dönüştür (HEIC→JPG), konum bilgisini ve istemediğin yerleri sil. Dosyan cihazından çıkmaz.',
     etiketler: ['📄 PDF araçları', '🖼️ Resim araçları', '🔒 Dosyan cihazında kalır'],
   },
   {
-    repo: 'tavaf-sayaci', ad: 'Tavaf Sayacı', tur: 'ibadet', renk: '#8a6a3b', emoji: '🕋', apk: 'tavaf-sayaci.apk',
+    repo: 'tavaf-sayaci', tarih: '2026-12-04', ad: 'Tavaf Sayacı', tur: 'ibadet', renk: '#8a6a3b', emoji: '🕋', apk: 'tavaf-sayaci.apk',
     aciklama: 'Umrede ve hacda tavaf ile sa’y şavtlarını GPS ile sayar: Hacerülesved hizasını ya da Safâ–Merve’yi her geçişinde titreşim, sesli sayı veya zil ile haber verir, 7’de bildirir. Yürüdüğün yolu haritaya çizip kaydeder. Android uygulamasıdır (APK).',
     etiketler: ['📱 Android APK', '📳 Titreşim + sesli sayı', '🗺️ Yol kaydı'],
   },
   {
-    repo: 'kuran-widget', ad: "Kur'an Widget", tur: 'ibadet', renk: '#0f3d2e', emoji: '📖', apk: 'kuran-widget.apk', iphone: 'iphone.html',
+    repo: 'kuran-widget', tarih: '2026-12-05', ad: "Kur'an Widget", tur: 'ibadet', renk: '#0f3d2e', emoji: '📖', apk: 'kuran-widget.apk', iphone: 'iphone.html',
     aciklama: "Telefonunun ana ekranına ayet ve hadis koyar. Ne sıklıkla değişeceğini sen seçersin (15 dakikadan her güne, ya da ekranı her açışında); istersen kilit ekranında da görünür. Ali Özek ve ark. meali, Arapçasıyla. Ücretsiz, reklamsız. Android'de APK, iPhone'da ücretsiz Scriptable uygulamasıyla.",
     etiketler: ['📱 Android + iPhone', '🔄 Değişme sıklığı sende', '📴 İnternetsiz çalışır'],
   },
   {
-    repo: 'miras-defteri', ad: 'Miras Defteri', tur: 'ibadet', renk: '#136f73', emoji: '⚖️',
+    repo: 'miras-defteri', tarih: '2026-12-04', ad: 'Miras Defteri', tur: 'ibadet', renk: '#136f73', emoji: '⚖️',
     aciklama: 'Hanefî mezhebine göre ferâiz (miras) hesabı: geride kalan yakınları seç, malı yaz; herkesin payını kesir, yüzde ve TL olarak gösterir. Her payın nedeni ve delili, pasta grafiği, örnekli ferâiz dersleri.',
     etiketler: ['📖 Neden bu pay?', '🥧 Pasta grafiği', '🔒 Bilgiler telefonda kalır'],
   },
   {
-    repo: 'namaz-vakti', ad: 'Namaz Vakti', tur: 'ibadet', renk: '#0b1430', emoji: '🕌',
+    repo: 'namaz-vakti', tarih: '2026-12-04', ad: 'Namaz Vakti', tur: 'ibadet', renk: '#0b1430', emoji: '🕌',
     aciklama: 'Konumunu bulup Diyanet’in ilçe vakitlerini getirir; bir sonraki namaza kalan süreyi sayar. İmsakiye, kerahat vakitleri, kandiller, haftalık kıldım tablosu ve kaza borcu, kıble pusulası ve zikirmatik.',
     etiketler: ['⏳ Kalan süre', '✅ Kıldım + kaza', '📴 İnternetsiz çalışır'],
   },
   {
-    repo: 'zekat-defteri', ad: 'Zekât Defteri', tur: 'ibadet', renk: '#4a1020', emoji: '💰',
+    repo: 'zekat-defteri', tarih: '2026-12-03', ad: 'Zekât Defteri', tur: 'ibadet', renk: '#4a1020', emoji: '💰',
     aciklama: 'Hanefî mezhebine göre zekâtını hesapla: nakit, döviz, altın, gümüş, ticaret malı, alacak ve borçlarını yaz; güncel fiyatlarla kırkta birini bulur. Nisaba ulaştığın günden bir hicrî yıl sayar, zekât gününe kaç gün kaldığını gösterir.',
     etiketler: ['📅 Hicrî yıl sayacı', '💱 Güncel altın / döviz', '🔒 Bilgiler telefonda kalır'],
   },
   {
-    repo: 'seferi-miyim', ad: 'Seferi miyim?', tur: 'ibadet', renk: '#0d2540', emoji: '🛣️',
+    repo: 'seferi-miyim', tarih: '2026-12-03', ad: 'Seferi miyim?', tur: 'ibadet', renk: '#0d2540', emoji: '🛣️',
     aciklama: 'Yolculukta seferî misin? Hanefî mezhebine göre: nereden nereye gideceğini seç, şehrinin son evinden varacağın yerin ilk evine yol 90 km’yi geçiyor mu, haritada gör. Yol seçenekleri, yolu çekip değiştirme, 15 gün kuralı ve dönüş yolu.',
     etiketler: ['🗺️ Harita', '🛣️ Yol seçenekleri', '🕌 Hanefî'],
   },
   {
-    repo: 'kiblegah', ad: 'Kıblegah', tur: 'ibadet', renk: '#0f3d2e', emoji: '🕋',
+    repo: 'kiblegah', tarih: '2026-11-29', ad: 'Kıblegah', tur: 'ibadet', renk: '#0f3d2e', emoji: '🕋',
     aciklama: 'Kıbleyi uydu haritasında bul. Kâbe’den evinin çatısına en kısa yolu Google Earth’teki gibi çizer; yönü çatına, sokağına bakarak okursun. Pusula kullanmaz, şaşmaz.',
     etiketler: ['🛰️ Uydu haritası', '🧭 Pusulasız', '🔒 Konum telefonda kalır'],
   },
