@@ -25,9 +25,9 @@ const UYGULAMALAR = [
     etiketler: ['📄 PDF araçları', '🖼️ Resim araçları', '🔒 Dosyan cihazında kalır'],
   },
   {
-    repo: 'tavaf-sayaci', tarih: '2026-12-04', ad: 'Tavaf Sayacı', tur: 'ibadet', renk: '#14110c', emoji: '🕋', apk: 'tavaf-sayaci.apk', kapak: 'ikonlar/kapak.jpg', ikonSurum: 2,
-    aciklama: 'Tavaf ve sa’y şavtlarını konumla sayar. Yürüdükçe Kâbe’yi, matafı ve Safâ–Merve yolunu bulunduğun yerden, göz hizasından 3 boyutlu gösterir. Her şavtın ve her yerin duası gelince kendiliğinden açılır. Kodla grup kurarsınız; herkes görüntüde ve haritada kendi rengi, adı ve okuyla görünür. İhram yasakları ve umre adımları da içinde. Android uygulamasıdır.',
-    etiketler: ['🕋 3 boyutlu, canlı', '🤲 Şavt şavt dua rehberi', '👥 Arkadaşını bul', '📴 İnternetsiz sayar'],
+    repo: 'tavaf-sayaci', tarih: '2026-12-04', ad: 'Tavaf Sayacı', tur: 'ibadet', renk: '#14110c', emoji: '🕋', apk: 'tavaf-sayaci.apk', iphone: 'iphone.html', kapak: 'ikonlar/kapak.jpg', ikonSurum: 2,
+    aciklama: 'Tavaf ve sa’y şavtlarını konumla sayar. Yürüdükçe Kâbe’yi, matafı ve Safâ–Merve yolunu bulunduğun yerden, göz hizasından 3 boyutlu gösterir. Her şavtın ve her yerin duası gelince kendiliğinden açılır. Kodla grup kurarsınız; herkes görüntüde ve haritada kendi rengi, adı ve okuyla görünür. İhram yasakları ve umre adımları da içinde. Android’de uygulama olarak kurulur, ekran kapalıyken de sayar; iPhone’da Safari ile ana ekrana eklenir, ekran açık kaldıkça sayar.',
+    etiketler: ['📱 Android + iPhone', '🕋 3 boyutlu, canlı', '🤲 Şavt şavt dua rehberi', '👥 Arkadaşını bul', '📴 İnternetsiz sayar'],
   },
   {
     repo: 'kuran-widget', tarih: '2026-12-05', ad: "Kur'an Widget", tur: 'ibadet', renk: '#0f3d2e', emoji: '📖', apk: 'kuran-widget.apk', iphone: 'iphone.html',
