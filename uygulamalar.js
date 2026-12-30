@@ -11,7 +11,8 @@
 //   emoji    : İkon yüklenemezse kapakta görünecek emoji
 //   apk      : (isteğe bağlı) Android uygulamasıysa APK dosya adı; 'Aç' yerine 'APK indir' düğmesi çıkar
 //   iphone   : (isteğe bağlı) APK'lı uygulamanın iPhone kurulum sayfası (ör. 'iphone.html'); iPhone'da bu düğme çıkar
-//   ikonSurum: (isteğe bağlı) uygulamanın simgesi değişince 1 artır, dükkan yenisini göstersin
+//   ikonSurum: (isteğe bağlı) uygulamanın simgesi ya da kapağı değişince 1 artır, dükkan yenisini göstersin
+//   kapak    : (isteğe bağlı) kartın üstünü dolduran geniş resim (16:10), ör. 'ikonlar/kapak.jpg'
 // İkon otomatik olarak <repo>/ikonlar/ikon-512.png adresinden alınır.
 // Sonra sw.js'teki ONBELLEK numarasını 1 artır, commit + push yap.
 // Oyunlar burada değil, Oyun Dükkanı'nda (enesozkayaa.github.io/oyun-dukkani).
@@ -24,9 +25,9 @@ const UYGULAMALAR = [
     etiketler: ['📄 PDF araçları', '🖼️ Resim araçları', '🔒 Dosyan cihazında kalır'],
   },
   {
-    repo: 'tavaf-sayaci', tarih: '2026-12-04', ad: 'Tavaf Sayacı', tur: 'ibadet', renk: '#8a6a3b', emoji: '🕋', apk: 'tavaf-sayaci.apk',
-    aciklama: 'Umrede ve hacda tavaf ile sa’y şavtlarını GPS ile sayar: Hacerülesved hizasını ya da Safâ–Merve’yi her geçişinde titreşim, sesli sayı veya zil ile haber verir, 7’de bildirir. Yürüdüğün yolu haritaya çizip kaydeder. Android uygulamasıdır (APK).',
-    etiketler: ['📱 Android APK', '📳 Titreşim + sesli sayı', '🗺️ Yol kaydı'],
+    repo: 'tavaf-sayaci', tarih: '2026-12-04', ad: 'Tavaf Sayacı', tur: 'ibadet', renk: '#14110c', emoji: '🕋', apk: 'tavaf-sayaci.apk', kapak: 'ikonlar/kapak.jpg', ikonSurum: 2,
+    aciklama: 'Tavaf ve sa’y şavtlarını konumla sayar. Yürüdükçe Kâbe’yi, matafı ve Safâ–Merve yolunu bulunduğun yerden, göz hizasından 3 boyutlu gösterir. Her şavtın ve her yerin duası gelince kendiliğinden açılır. İhram yasakları ve umre adımları da içinde. Android uygulamasıdır.',
+    etiketler: ['🕋 3 boyutlu, canlı', '🤲 Şavt şavt dua rehberi', '📴 İnternetsiz sayar'],
   },
   {
     repo: 'kuran-widget', tarih: '2026-12-05', ad: "Kur'an Widget", tur: 'ibadet', renk: '#0f3d2e', emoji: '📖', apk: 'kuran-widget.apk', iphone: 'iphone.html',
