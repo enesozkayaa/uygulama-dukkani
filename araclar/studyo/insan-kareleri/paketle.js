@@ -1,0 +1,14 @@
+// kareleri tek dosyada toplar: yalnız kişinin değiştirdiği dikdörtgen saklanır, kenarı arka plana yumuşatılır
+const { KLASOR, ADLAR, CEP, W, H, CIKTI, EK, Q, QA } = window.PK, ac = u => new Promise((r, k) => { const i = new Image(); i.onload = () => r(i); i.onerror = () => k(new Error('açılmadı ' + u)); i.src = 'file:///' + u + '?' + Math.random(); });
+const tv = (w, h) => { const t = document.createElement('canvas'); t.width = w; t.height = h; return t; }, veri = async (t, q) => new Uint8Array(await (await new Promise(r => t.toBlob(r, 'image/webp', q))).arrayBuffer());
+const t = tv(W, H), c = t.getContext('2d', { willReadFrequently: true }); c.drawImage(await ac(KLASOR + '/bos.png'), 0, 0); const B = c.getImageData(0, 0, W, H), parca = [], kare = []; let o = 0; const ekle = u => { parca.push(u); const k = { o, n: u.length }; o += u.length; return k; }, bos = ekle(await veri(t, .86));
+for (let i = 0; i < ADLAR.length; i++) {
+  c.drawImage(await ac(`${KLASOR}/${i}.png`), 0, 0); const D = c.getImageData(0, 0, W, H), d = D.data, b = B.data, f = new Float32Array(W * H); for (let k = 0; k < W * H; k++) f[k] = Math.abs(d[k * 4] - b[k * 4]) + Math.abs(d[k * 4 + 1] - b[k * 4 + 1]) + Math.abs(d[k * 4 + 2] - b[k * 4 + 2]);
+  // satır/sütun ortalaması ile sınır bul (tek tük gürültüye takılmasın): 8×8 kutu ortalaması > 9
+  let x0 = W, y0 = H, x1 = 0, y1 = 0; for (let y = 0; y < H; y += 8) for (let x = 0; x < W; x += 8) { let s = 0; for (let j = 0; j < 8; j++) for (let l = 0; l < 8; l++) s += f[Math.min(H - 1, y + j) * W + Math.min(W - 1, x + l)]; if (s / 64 > 10) { x0 = Math.min(x0, x); y0 = Math.min(y0, y); x1 = Math.max(x1, x + 8); y1 = Math.max(y1, y + 8); } }
+  const P = 14; x0 = Math.max(0, x0 - P); y0 = Math.max(0, y0 - P); x1 = Math.min(W, x1 + P); y1 = Math.min(H, y1 + P); const w = x1 - x0, h = y1 - y0;
+  for (let y = y0; y < y1; y++) for (let x = x0; x < x1; x++) { const e = Math.min(x0 ? x - x0 : 99, y0 ? y - y0 : 99, x1 < W ? x1 - 1 - x : 99, y1 < H ? y1 - 1 - y : 99), a = Math.min(1, e / P), m = a * a * (3 - 2 * a), k = (y * W + x) * 4; for (let j = 0; j < 3; j++) d[k + j] = b[k + j] + (d[k + j] - b[k + j]) * m; }
+  const s = tv(w, h); s.getContext('2d').putImageData(D, -x0, -y0); kare.push({ a: ADLAR[i], x: x0, y: y0, ...ekle(await veri(s, QA && ADLAR[i].includes(':') ? QA : Q || .82)), c: CEP[i] });
+}
+const J = new TextEncoder().encode(JSON.stringify({ w: W, h: H, ...EK, bos, kare })), son = new Uint8Array(4 + J.length + o); new DataView(son.buffer).setUint32(0, J.length, true); son.set(J, 4); let q = 4 + J.length; for (const u of parca) { son.set(u, q); q += u.length; }
+let s = ''; for (let i = 0; i < son.length; i += 30000) s += String.fromCharCode.apply(null, son.subarray(i, i + 30000)); await kaydet(CIKTI, 'data:application/octet-stream;base64,' + btoa(s)); return `${ADLAR.length} kare, ${(son.length / 1024).toFixed(0)} KB, ort. ${(o / ADLAR.length / 1024).toFixed(1)} KB`;

@@ -45,7 +45,12 @@
     // ikonSurum: uygulamanın simgesi değişince uygulamalar.js'te 1 artır, tarayıcı eskisini göstermesin
     const surum = o.ikonSurum ? '?v=' + o.ikonSurum : '', kare = () => { resim.className = ''; resim.onerror = () => resim.remove(); resim.src = adres + 'ikonlar/ikon-512.png' + surum; };
     // kapak: kartın üstünü boydan boya dolduran geniş resim; yüklenemezse kare simge gösterilir
-    if (o.kapak) { resim.className = 'genis'; resim.onerror = kare; resim.src = adres + o.kapak + surum; } else kare();
+    if (o.kapak) {
+      resim.className = 'genis'; resim.crossOrigin = 'anonymous'; resim.onerror = kare;
+      // derinlik: kapak, telefonu oynatınca ya da sayfayı kaydırınca hafifçe 3 boyutlu oynar (canli-kapak.js)
+      if (o.derinlik) resim.onload = () => { if (resim.classList.contains('genis')) CanliKapak.ekle(kapak, resim, o.repo, 'derinlik/' + o.repo + '.webp'); };
+      resim.src = adres + o.kapak + surum;
+    } else kare();
     kapak.append(yedek, resim);
 
     const govde = el('div', 'govde');

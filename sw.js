@@ -4,9 +4,9 @@
 // Not: Uygulamaların kendileri burada saklanmaz; her uygulama kendi adresinden açılır.
 // =============================================================
 
-const ONBELLEK = 'uygulama-dukkani-v15';
+const ONBELLEK = 'uygulama-dukkani-v16';
 const DOSYALAR = [
-  './', 'index.html', 'style.css', 'uygulamalar.js', 'dukkan.js',
+  './', 'index.html', 'style.css', 'uygulamalar.js', 'canli-kapak.js', 'dukkan.js',
   'manifest.webmanifest', 'ikonlar/ikon-192.png', 'ikonlar/ikon-512.png',
 ];
 

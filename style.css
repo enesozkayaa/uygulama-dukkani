@@ -55,8 +55,11 @@ h1 { margin: 0; font-size: clamp(26px, 6vw, 38px); letter-spacing: .5px; }
 }
 .kapak img.genis {
   left: 0; top: 0; width: 100%; height: 100%; object-fit: cover;
-  transform: none; border-radius: 0; box-shadow: none;
+  transform: scale(1.035); border-radius: 0; box-shadow: none;
 }
+/* canli-kapak.js'in çizdiği, hafifçe 3 boyutlu oynayan kapak */
+.kapak canvas.canli { position: absolute; inset: 0; width: 100%; height: 100%; animation: kapakBelir .5s ease; }
+@keyframes kapakBelir { from { opacity: 0; } }
 .yedek {
   position: absolute; inset: 0; display: grid; place-items: center; font-size: 72px;
 }

@@ -1,0 +1,9 @@
+// Renk + saydamlık resimlerini birleştirip küçültür (webp). Kullanım: node cek.mjs --js "window.ISLER=[{r:'renk.png',m:'maske.png',c:'cikti.webp',w:900,q:.85,on:1}]" gibi bir liste ile başlatılır.
+// on:1 → kenardaki siyahla karışmış renk geri açılır. m yoksa saydamlık yok.
+const ac = u => new Promise((r, k) => { const i = new Image(); i.onload = () => r(i); i.onerror = () => k(new Error('açılmadı ' + u)); i.src = 'file:///' + u + '?' + Math.random(); });
+const lin = new Float32Array(256).map((_, i) => { const v = i / 255; return v <= .04045 ? v / 12.92 : ((v + .055) / 1.055) ** 2.4; }), srg = x => 255 * (x <= .0031308 ? x * 12.92 : 1.055 * x ** (1 / 2.4) - .055);
+const cik = []; for (const J of window.ISLER) {
+  const R = await ac(J.r), w0 = R.width, h0 = R.height, t = document.createElement('canvas'); t.width = w0; t.height = h0; const c = t.getContext('2d', { willReadFrequently: true }); c.drawImage(R, 0, 0);
+  if (J.m) { const d = c.getImageData(0, 0, w0, h0), M = await ac(J.m); c.clearRect(0, 0, w0, h0); c.drawImage(M, 0, 0, w0, h0); const m = c.getImageData(0, 0, w0, h0).data; for (let i = 0; i < d.data.length; i += 4) { const a = Math.min(1, lin[m[i]] * 1.02); d.data[i + 3] = 255 * a + .5; if (J.on && a > .02 && a < .995) for (let k = 0; k < 3; k++) d.data[i + k] = Math.min(255, srg(Math.min(1, lin[d.data[i + k]] / a))); } c.putImageData(d, 0, 0); }
+  const w = J.w || w0, h = Math.round(h0 * w / w0), y = document.createElement('canvas'); y.width = w; y.height = h; const q = y.getContext('2d'); q.imageSmoothingQuality = 'high'; if (J.kes) { q.beginPath(); q.arc(w / 2, h / 2, w * J.kes, 0, 7); q.clip(); } q.drawImage(t, 0, 0, w, h); await kaydet(J.c, y.toDataURL(/jpg$/.test(J.c) ? 'image/jpeg' : 'image/webp', J.q || .85)); cik.push(`${J.c.split('/').pop()} ${w}x${h}`); }
+return cik.join(' | ');
