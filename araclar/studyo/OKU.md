@@ -28,5 +28,5 @@ GLSL'de üç işlev yazılır: `vec2 harita(vec3 p)` (uzaklık, malzeme no), `vo
 ## Diğer işler
 - `--derinlik 1`: renk yerine derinlik haritası (yakın = açık). Dükkandaki canlı kapak bunu kullanır: önce `--sahne AD --derinlik 1 --w 640 --h 400 --spp 24 --cikti C:/…/x.png` (namazvakti için `--disSpp 2` ekle), sonra `derinlik-paket.js` ile `derinlik/<repo>.webp` yap.
 - `--bos 1`, `--katman maske`: arka planı ya da nesnenin saydamlığını ayrı çizer; `paket.js` ikisini birleştirip webp yapar.
-- `insan-kareleri/`: Namaz Vakti'ndeki rekat sayacının kişisi (sahneler/insan.js) için kare çizme ve paketleme.
+- `insan-kareleri/`: Namaz Vakti'ndeki rekat sayacının kişisi (sahneler/insan.js) için kare çizme ve paketleme. Duruşlar net, aralarındaki geçişler `--bulanik` ile (gerçek kameradaki gibi hareket bulanıklığı) çizilir; dönen kişi 72 kare. Kare sayısı ve hız `kareler.js`te. Yeni paketten sonra Namaz Vakti `sw.js`te RESIM_ONBELLEK numarasını artır.
 - `sahneler/tesbih.js`: Namaz Vakti'ndeki kehribar tesbih (`--parca zemin`, `--parca boncuk`), `sahneler/pusula.js` ve `kabe.js`: pusula parçaları, `sahneler/mihrap.js`, `seccade.js`, `oda.js`: Kıblegah'ın kamera görüntüsü.
